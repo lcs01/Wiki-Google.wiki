@@ -1,1 +1,1 @@
-Android est développé par Google
+Android, prononcé à la française /ɑ̃.dʁɔ.id/, en anglais /ˈænˌdɹɔɪd/, est un système d'exploitation mobile fondé sur le noyau Linux et développé actuellement par Google. Wikipédia
