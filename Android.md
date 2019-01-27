@@ -1,0 +1,1 @@
+Android est développé par Google
